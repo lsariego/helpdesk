@@ -1,0 +1,8 @@
+# Dependencias de Node
+node_modules/
+# Variables de entorno y claves
+.env
+# Archivos generados por Python
+__pycache__/
+# Entorno virtual de Python
+.venv/
