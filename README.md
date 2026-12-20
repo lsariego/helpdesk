@@ -19,4 +19,7 @@ A ticket-based support management platform driven by service requests.
 
 On the backend, Python and AWS.
 
+## How to Contribute
+
+To contribute to this project, please read [CONTRIBUTING](CONTRIBUTING.md).
 For requests, create an issue on the repository.
