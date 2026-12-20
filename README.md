@@ -21,5 +21,5 @@ On the backend, Python and AWS.
 
 ## How to Contribute
 
-For Contribute on this project, please check [CONTRIBUTING](CONTRIBUTING.md)
+To Contribute on this project, please read [CONTRIBUTING](CONTRIBUTING.md)
 For requests, create an issue on the repository.
