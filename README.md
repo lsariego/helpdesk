@@ -19,4 +19,6 @@ A ticket-based support management platform driven by service requests.
 
 On the backend, Python and AWS.
 
-For more information: leonardo.egnen@gmail.com
+## How to Contribute
+
+For Contribute on this project, please check [CONTRIBUTING](CONTRIBUTING.md)
