@@ -27,3 +27,7 @@ For requests, create an issue on the repository.
 ## Project Status
 
 12-21-26: Initial setup with definition of main branches in the project repository.
+
+## License
+
+License: to be defined.
