@@ -17,7 +17,7 @@ A ticket-based support management platform driven by service requests.
 - Nuxt
 - Node
 
-On the backend, Python and AWS.
+On the backend, Python, PostgreSQL and AWS.
 
 ## How to Contribute
 
