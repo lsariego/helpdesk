@@ -32,13 +32,35 @@ The required working flow: feature/working -> develop -> release/stable -> main
 
 ## Commit Convention
 
-- <type>[scope optional]: <description>
-- **Valid convention examples**:
+We follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Because `develop` uses squash merge, the **PR title** becomes the commit message,
+so the PR title must follow this format:
 
-1. docs: Includes commit convention in CONTRIBUTING.md (#21)
-2. feat: Front end atoms components (#N)
-3. refactor: Refactor components/atoms/Button component (#N)
+```text
+<type>[optional scope]: <description>
+```
 
-- **Invalidad convention example**:
+GitHub appends the PR number `(#N)` automatically when squashing.
 
-1. Reject expired tokens (#N)
+### Allowed types
+
+| Type       | Use for                                                 |
+| ---------- | ------------------------------------------------------- |
+| `feat`     | A new feature                                           |
+| `fix`      | A bug fix                                               |
+| `docs`     | Documentation only                                      |
+| `refactor` | Code change that neither fixes a bug nor adds a feature |
+| `test`     | Adding or fixing tests                                  |
+| `chore`    | Maintenance tasks                                       |
+| `ci`       | CI/CD configuration                                     |
+
+### Valid examples
+
+- `docs: add commit convention to CONTRIBUTING (#21)`
+- `feat(ui): add atom components (#25)`
+- `refactor: simplify Button component (#31)`
+
+### Invalid examples
+
+- `Reject expired tokens`: missing type.
+- `update: stuff`: `update` is not an allowed type.
