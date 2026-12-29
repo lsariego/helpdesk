@@ -29,3 +29,16 @@ The required working flow: feature/working -> develop -> release/stable -> main
 - **Post-Merge Cleanup & Sync**:
   1. Delete the `hotfix/*` branch once merged.
   2. Sync/align both `release/stable` and `develop` from `main` to propagate the fix across all environments.
+
+## Commit Convention
+
+- <type>[scope optional]: <description>
+- **Valid convention examples**:
+
+1. docs: Includes commit convention in CONTRIBUTING.md (#21)
+2. feat: Front end atoms components (#N)
+3. refactor: Refactor components/atoms/Button component (#N)
+
+- **Invalidad convention example**:
+
+1. Reject expired tokens (#N)
