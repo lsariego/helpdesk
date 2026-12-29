@@ -29,3 +29,38 @@ The required working flow: feature/working -> develop -> release/stable -> main
 - **Post-Merge Cleanup & Sync**:
   1. Delete the `hotfix/*` branch once merged.
   2. Sync/align both `release/stable` and `develop` from `main` to propagate the fix across all environments.
+
+## Commit Convention
+
+We follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Because `develop` uses squash merge, the **PR title** becomes the commit message,
+so the PR title must follow this format:
+
+```text
+<type>[optional scope]: <description>
+```
+
+GitHub appends the PR number `(#N)` automatically when squashing.
+
+### Allowed types
+
+| Type       | Use for                                                 |
+| ---------- | ------------------------------------------------------- |
+| `feat`     | A new feature                                           |
+| `fix`      | A bug fix                                               |
+| `docs`     | Documentation only                                      |
+| `refactor` | Code change that neither fixes a bug nor adds a feature |
+| `test`     | Adding or fixing tests                                  |
+| `chore`    | Maintenance tasks                                       |
+| `ci`       | CI/CD configuration                                     |
+
+### Valid examples
+
+- `docs: add commit convention to CONTRIBUTING (#21)`
+- `feat(ui): add atom components (#25)`
+- `refactor: simplify Button component (#31)`
+
+### Invalid examples
+
+- `Reject expired tokens`: missing type.
+- `update: stuff`: `update` is not an allowed type.
